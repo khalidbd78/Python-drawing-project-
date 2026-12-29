@@ -9,5 +9,10 @@ Step-by-step Python `turtle` graphics drawing of Oggy using Bézier contours.
 ## How to Run
 ```bash
 python draw-oggy.py
+```
+## Output Preview
+
+![Oggy Turtle Drawing](oggy.jpg)
+
 
 
